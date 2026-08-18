@@ -1,0 +1,1370 @@
+
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap" rel="stylesheet" />
+    <title>Herbalicioushoot : Personal Information Protection Policy</title>
+    <meta property="og:title" content="Herbalicioushoot : Personal Information Protection Policy" />
+    <meta property="og:image" content="logo2.png" />
+    
+    <meta property="og:description" content="Herbalicioushoot : Personal Information Protection Policy" />
+    <meta name="description" content="Herbalicioushoot : Personal Information Protection Policy" />
+    <link rel="shortcut icon" href="logo2.png" type="image/x-icon" />
+    
+
+    <style>
+      :root{
+        --cb-1: linear-gradient(150deg, #ff6b6b, #f7b32b 80%);
+        --cb-2: linear-gradient(150deg, #43cea2, #185a9d 80%);
+        --cb-3: linear-gradient(150deg, #8e2de2, #4a00e0 80%);
+        --cb-4: linear-gradient(150deg, #ff9966, #ff5e62 80%);
+        --cb-5: linear-gradient(150deg, #00c6ff, #0072ff 80%);
+
+        --cq-1: linear-gradient(145deg, transparent 35%, #ff6b6b, #f7b32b);
+        --cq-2: linear-gradient(145deg, transparent 35%, #43cea2, #185a9d);
+        --cq-3: linear-gradient(145deg, transparent 35%, #8e2de2, #4a00e0);
+        --cq-4: linear-gradient(145deg, transparent 35%, #ff9966, #ff5e62);
+        --cq-5: linear-gradient(145deg, transparent 35%, #00c6ff, #0072ff);
+      }
+
+      *{
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body{
+        direction: ltr;
+        font-family: 'Cairo', sans-serif !important;
+        font-size: clamp(13px, 4vw, 16px);
+        margin: 0;
+        padding: 0px;
+        line-height:  1.3;
+        position: relative;
+        width: 100%;
+        background-position: center;
+        background-size: cover;
+      }
+
+      body::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-image: url(graphics/bg-overlay_1366x7680.png);
+        background-attachment: fixed;
+        background-position: center;
+        background-color: #212121f5;
+        background-size: cover;
+        z-index: -1;
+      }
+
+      h1,
+      h2,
+      h3,
+      h4,
+      h5,
+      p{
+        padding: 0;
+        margin: 0;
+      }
+
+      p, li{
+        padding: 5px 0;
+        line-height: 2.4;
+      }
+
+      li{
+        margin: 0 5px;
+      }
+
+      a{
+        text-decoration: none;
+        color: inherit;
+        cursor: pointer;
+      }
+
+      img{
+        display: block;
+        max-width: 100%;
+        max-height: 100%;
+      }
+
+      ul{
+        margin: 0;
+        padding: 0;
+      }
+
+      .main-container{
+        width: auto;
+        padding-right: 25px;
+        padding-left: 25px;
+        margin-right: auto;
+        margin-left: auto;
+      }
+
+      @media screen and (min-width: 480px) {
+        .main-container{
+        max-width: 450px;
+        }
+      }
+      @media screen and (min-width: 575px){
+        .main-container{
+          max-width: 540px;
+        }
+      }
+      @media screen and (min-width: 768px) {
+        .main-container{
+        max-width: 730px;
+        }
+      }
+      @media screen and (min-width: 992px) {
+        .main-container{
+          max-width: 960px;
+        }
+      }
+
+      @media screen and (min-width: 1200px){
+        .main-container{
+          max-width: 1170px;
+          }
+      }
+
+      @media (min-width: 1400px){
+        .main-container{
+          max-width: 1274px;
+        }
+      }
+
+      .privacy__block-lay{
+        background-color: #212121;
+      }
+
+      .privacy__block{
+        padding: 68px 0;
+        overflow: hidden;
+        width: 100%;
+      }
+
+      .content-privacy{
+        opacity: 0.8;
+        font-size: clamp(16px, 4vw, 18px);
+        color: #fff;
+        text-align: justify;
+      }
+
+      .content-privacy a{
+        transition: 0.3s ease;
+        color: #fff;
+      }
+
+      .content-privacy a:hover{
+        opacity: 0.5;
+      }
+
+      .header-lay{
+        position: absolute;
+        width: 100%;
+        left: 0;
+        top: 0;
+        z-index: 2;
+      }
+
+      .header{
+        padding: 17px 0;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        gap: 25px;
+      }
+
+      .logo{
+        gap: 14px;
+        flex-direction: row;
+        display: flex;
+        align-items: center;
+      }
+
+      .logoImg img{
+        width: 31px;
+      }
+
+      .logoTitle h2{
+        transition: 0.3s ease;
+        color: #fff;
+        font-size: clamp(14px, 4vw, 18px);
+        margin: 0;
+      }
+
+      .logoTitle h2:hover{
+        opacity: 0.5;
+      }
+
+      .navigation{
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 17px;
+      }
+
+      .nav-link{
+        transition: 0.3s ease;
+        color: #fff;
+        font-size: clamp(14px, 4vw, 16px);
+      }
+
+      .nav-link:hover{
+        opacity: 0.5;
+      }
+
+      .header-contact{
+        display: flex;
+        flex-direction: row-reverse;
+        align-items: center;
+        gap: 14px;
+      }
+
+      .header-contact__link{
+        padding: 4px;
+        transition: 0.3s ease;
+        background: #009500;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 25px;
+        height: 25px;
+      }
+
+      .header-contact__link svg{
+        fill: #fff;
+        width: 22px;
+        height: 22px;
+      }
+
+      .header-contact__link:hover{
+        opacity: 0.5;
+      }
+
+      .header-hero{
+        position: relative;
+        padding: 115px 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        min-height: 50vh;
+        text-align: center;
+      }
+
+      .header-hero h1{
+        text-transform: inherit;
+        font-size: clamp(50px, 6vw, 80px);
+        -webkit-text-fill-color: transparent;
+        background: var(--cb-3);
+        -webkit-background-clip: text;
+        display: inline-block;
+      }
+
+      .banner__scroll-down {
+        position: absolute;
+        z-index: 2;
+        width: 100%;
+        bottom: 17px;
+        display: flex;
+        justify-content: center;
+      }
+
+      .banner__scroll-down a {
+        animation: fadebottom 3.6s ease-in-out infinite;
+      }
+
+      @keyframes fadebottom {
+        0% {
+          opacity: 1;
+          transform: translateY(0);
+        }
+
+        25% {
+          opacity: 0;
+          transform: translateY(17px);
+        }
+
+        30% {
+          opacity: 0;
+          transform: translateY(0);
+        }
+
+        45% {
+          opacity: 1;
+          transform: translateY(0);
+        }
+
+        100% {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      .banner__scroll-icon {
+        width: 55px;
+        height: 55px;
+        fill: #fff;
+      }
+
+      .main-button{
+        border: 1px solid #fff;
+        cursor: pointer;
+        font-weight: bold;
+        transition: 0.5s ease;
+        padding: 14px 25px;
+        font-size: clamp(16px, 4vw, 18px);
+        text-align: center;
+        background-color: #009500;
+        color: #fff;
+      }
+
+      .main-button:hover{
+        border: 1px solid #009500;
+        color: #009500;
+        background-color: #fff;
+      }
+
+      .stats-lay{
+        background-color: #212121;
+      }
+
+      .stats{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 25px;
+        flex-direction: row-reverse;
+        padding: 106px 0;
+      }
+
+      .stats h2{
+        font-size: clamp(22px, 4vw, 30px);
+        color: #fff;
+        flex: 1;
+      }
+
+      .stats-box{
+        flex: 3;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 25px;
+      }
+
+      .stats-card{
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        text-align: center;
+        gap: 5px;
+      }
+
+      .stats-card h1{
+        color: #ffffffb3;
+        font-size: clamp(14px, 4vw, 16px);
+      }
+
+      .stats-card h5{
+        color: #009500;
+        font-size: clamp(22px, 4vw, 40px);
+      }
+
+      .aboutus-lay{
+        position: relative;
+        width: 100%;
+        background-position: center;
+        background-size: cover;
+      }
+
+      .aboutus-lay::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-image: url(graphics/bg-overlay_1366x7681.png);
+        background-attachment: fixed;
+        background-position: center;
+        background-color: #212121f5;
+        background-size: cover;
+        z-index: -1;
+      }
+
+      .aboutus{
+        display: flex;
+        justify-content: space-between;
+        gap: 68px;
+        flex-direction: row-reverse;
+        padding: 106px 0;
+      }
+
+      .aboutus-text{
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        align-items: start;
+        gap: 25px;
+        flex: 1;
+      }
+
+      .aboutus-text h2{
+        color: #fff;
+        font-size: clamp(30px, 4vw, 40px);
+      }
+
+      .aboutus-text p{
+        padding: 0;
+        color: #ffffffb3;
+        font-size: clamp(16px, 4vw, 18px);
+      }
+
+      .aboutus-img {
+        position: relative;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex: 1;
+        overflow: hidden;
+      }
+
+      .aboutus-img img {
+        object-fit: cover;
+        max-width: 100%;
+        max-height: 100%;
+        width: 60%;
+        height: 60%;
+        transition: 0.3s ease;
+      }
+
+      .aboutus-img__first {
+        position: absolute;
+        top: 0;
+        left: 0;
+        z-index: 2;
+      }
+
+      .aboutus-img__first:hover, .aboutus-img__second:hover{
+        width: 100%;
+        height: 100%;
+        z-index: 2;
+      }
+
+      .aboutus-img__second {
+        position: absolute;
+        bottom: 0;
+        right: 0;
+        z-index: 1;
+      }
+
+      .tarif-lay{
+        padding: 68px 0;
+        background-color: #212121;
+      }
+
+      .tarif{
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 25px;
+      }
+
+      .tarif-card{
+        display: flex;
+        flex-direction: column;
+        gap: 17px;
+        background-color: #121212;
+        padding: 25px;
+      }
+
+      .tarif-card:nth-child(2){
+        box-shadow: rgba(255, 255, 255, 0.35) 0px 5px 15px;
+      }
+
+      .tarif-title{
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+      }
+
+      .tarif-title h2{
+        color: #fff;
+        font-size: clamp(22px, 4vw, 30px);
+      }
+
+      .tarif-title h5{
+        color: #009500;
+        font-size: clamp(30px, 4vw, 40px);
+      }
+
+      .tarif-title h5 span{
+        color: rgb(111,111,111);
+        font-size: clamp(18px, 4vw, 22px);
+      }
+
+      .line-card{
+        width: 100%;
+        height: 2px;
+        background-color: rgba(255, 255, 255, 0.05);
+      }
+
+      .tarif-content{
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 25px;
+      }
+
+      .tarif-content ul{
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 17px;
+      }
+
+      .tarif-content ul li{
+        padding: 0;
+        margin: 0;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 14px;
+      }
+
+      .tarif-content ul li h5{
+        flex: 1;
+        font-weight: normal;
+        color: #fff;
+        font-size: clamp(16px, 4vw, 18px);
+      }
+
+      .tarif-content ul li svg{
+        width: 17px;
+        height: 17px;
+        fill: #009500;
+      }
+
+      .pricing_main_filter--cardtu, .fare_wrapper-boxlm, .basis_filter--cardtu, .pad_indent_filter--cardtu, .indent_filter--cardtu, .indentPadding_transaction__boxjk{
+        background: none !important;
+        padding: 0 !important;
+      }
+
+      .our-service_lay{
+        position: relative;
+        width: 100%;
+        background-position: center;
+        background-size: cover;
+      }
+
+      .our-service_lay::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-image: url(graphics/bg-overlay_1366x7681.png);
+        background-attachment: fixed;
+        background-position: center;
+        background-color: #212121f5;
+        background-size: cover;
+        z-index: -1;
+      }
+
+      .our-service{
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        gap: 68px;
+        padding: 68px 0;
+      }
+
+      .our-service-title{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 25px;
+      }
+
+      .our-service-title h2{
+        color: #fff;
+        font-size: clamp(30px, 4vw, 40px);
+      }
+
+      .our-service-title p{
+        padding: 0;
+        color: #ffffffb3;
+        font-size: clamp(16px, 4vw, 18px);
+      }
+
+      .our-service_box{
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 25px;
+      }
+
+      .our-service_card{
+        align-items: start;
+        background-color: #212121;
+        padding: 17px;
+        display: flex;
+        gap: 17px;
+        flex-direction: column-reverse;
+      }
+
+      .our-service_svg{
+        padding: 4px;
+        background: #009500;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 50px;
+        height: 50px;
+      }
+
+      .our-service_svg svg{
+        fill: #fff;
+        width: 25px;
+        height: 25px;
+      }
+
+      .our-service_card span{
+        width: 50px;
+        height: 2px;
+        background-color: rgba(255, 255, 255, 0.2);
+      }
+
+      .our-service_card h5{
+        flex: 1;
+        font-weight: normal;
+        color: #fff;
+        font-size: clamp(16px, 4vw, 18px);
+      }
+
+      .article-lay{
+        background-color: #212121;
+      }
+
+      .article {
+        padding: 68px 0;
+      }
+
+      .article-title {
+        margin-bottom: 68px;
+        text-align: center;
+        font-size: clamp(30px, 4vw, 40px);
+        color: #fff;
+      }
+
+      .article-block {
+        overflow: hidden;
+        position: relative;
+      }
+
+      .article-block-image {
+        clip-path: polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%);
+        object-fit: contain;
+        float: left;
+        width: 40%;
+        margin: 35px;
+        margin-top: 0;
+        margin-left: 0;
+      }
+
+      .article-block-content {
+        color: #fff;
+        font-size: clamp(16px, 4vw, 18px);
+      }
+
+      .article-block-content ul {
+        list-style: inside;
+      }
+
+      .article-price {
+        margin-top: 35px;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 5px;
+      }
+
+      .article-price h5{
+        color: #fff;
+        font-size: clamp(30px, 4vw, 40px);
+        font-weight: bold;
+      }
+
+      .reviews-lay{
+        position: relative;
+        width: 100%;
+        background-position: center;
+        background-size: cover;
+      }
+
+      .reviews-lay::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-image: url(graphics/bg-overlay_1366x7681.png);
+        background-attachment: fixed;
+        background-position: center;
+        background-color: #212121f5;
+        background-size: cover;
+        z-index: -1;
+      }
+
+      .reviews {
+        display: flex;
+        flex-direction: column;
+        gap: 68px;
+        padding: 68px 0;
+      }
+
+      .reviews h2{
+        color: #fff;
+        font-size: clamp(30px, 4vw, 40px);
+        text-align: center;
+      }
+
+      .reviews-container {
+        direction: initial;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        position: relative;
+      }
+
+      .reviews-slider {
+        display: flex;
+        transition: transform 0.5s ease-in-out;
+        width: 100%;
+      }
+
+      .reviews-card {
+        min-width: 100%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 17px;
+        justify-content: center;
+      }
+
+      .reviews-card h5 {
+        color: #fff;
+        font-size: clamp(22px, 4vw, 30px);
+      }
+
+      .reviews-card img {
+        border: 2px solid #009500;
+        width: 222px;
+        height: 222px;
+        object-fit: cover;
+        border-radius: 0%;
+      }
+
+      .reviews-card p {
+        opacity: 0.8;
+        font-size: clamp(16px, 4vw, 18px);
+        color: #fff;
+        padding: 0;
+      }
+
+      .fields-form_lay{
+        padding: 68px 0;
+        background-color: #212121;
+      }
+
+      .fields-form {
+        border-radius: 25px;
+        background: linear-gradient(#212121, #212121) padding-box,
+        var(--cq-3) border-box;
+        border: 2px solid transparent;
+        padding: 25px;
+        width: 70%;
+        margin: 0 auto;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .fields-title{
+        text-align: center;
+        margin-bottom: 35px;
+        font-size: clamp(30px, 4vw, 40px);
+        color: #fff;
+      }
+
+      .input-container {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+      }
+
+      .input-container label{
+        color: #717171;
+      }
+
+      .input-container .input-form-box__part, .input-container .textarea-form-box__part, .form button {
+        outline: none;
+        margin: 5px 0;
+      }
+
+      .input-container .input-form-box__part {
+        transition: 0.3s ease;
+        border: none;
+        border-radius: 14px;
+        border: 2px solid #414141;
+        color: #fff;
+        background-color: transparent;
+        padding: 17px;
+        font-size: 16px;
+        line-height: 20px;
+      }
+
+      .input-container .textarea-form-box__part {
+        transition: 0.3s ease;
+        border: none;
+        border-radius: 14px;
+        border: 2px solid #414141;
+        color: #fff;
+        background-color: transparent;
+        padding: 17px;
+        font-size: 16px;
+        line-height: 20px;
+        resize: vertical;
+        min-height: 35px;
+        max-height: 101px;
+      }
+
+      .input-container .input-form-box__part:hover, .input-container .textarea-form-box__part:hover, .input-container .input-form-box__part:focus, .input-container .textarea-form-box__part:focus{
+        border: 2px solid #009500;
+      }
+
+      .input-container .input-form-box__part::placeholder, .input-container .textarea-form-box__part::placeholder{
+        color: #717171;
+      }
+
+      .check{
+        transition: 0.3s ease;
+        color: #ffffffb3;
+      }
+
+      .check:hover{
+        opacity: 0.5;
+      }
+
+      .form-check {
+        color: #ffffffb3;
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        justify-content: flex-start;
+        padding: 17px 0;
+      }
+
+      .form-check .form-check-input{
+        margin: 0;
+      }
+
+      .submit-form {
+        margin: 0 auto !important;
+      }
+
+      .ui-checkbox {
+        --primary-color: #1677ff;
+        --secondary-color: #fff;
+        --primary-hover-color: #4096ff;
+        --checkbox-diameter: 20px;
+        --checkbox-border-radius: 5px;
+        --checkbox-border-color: #d9d9d9;
+        --checkbox-border-width: 1px;
+        --checkbox-border-style: solid;
+        --checkmark-size: 1.2;
+      }
+
+      .ui-checkbox,
+      .ui-checkbox *,
+      .ui-checkbox *::before,
+      .ui-checkbox *::after {
+        -webkit-box-sizing: border-box;
+        box-sizing: border-box;
+      }
+
+      .ui-checkbox {
+        -webkit-appearance: none;
+        -moz-appearance: none;
+        appearance: none;
+        width: var(--checkbox-diameter);
+        height: var(--checkbox-diameter);
+        border-radius: var(--checkbox-border-radius);
+        background: var(--secondary-color);
+        border: var(--checkbox-border-width) var(--checkbox-border-style) var(--checkbox-border-color);
+        -webkit-transition: all 0.3s;
+        -o-transition: all 0.3s;
+        transition: all 0.3s;
+        cursor: pointer;
+        position: relative;
+      }
+
+      .ui-checkbox::after {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        -webkit-box-shadow: 0 0 0 calc(var(--checkbox-diameter) / 2.5) var(--primary-color);
+        box-shadow: 0 0 0 calc(var(--checkbox-diameter) / 2.5) var(--primary-color);
+        border-radius: inherit;
+        opacity: 0;
+        -webkit-transition: all 0.5s cubic-bezier(0.12, 0.4, 0.29, 1.46);
+        -o-transition: all 0.5s cubic-bezier(0.12, 0.4, 0.29, 1.46);
+        transition: all 0.5s cubic-bezier(0.12, 0.4, 0.29, 1.46);
+      }
+
+      .ui-checkbox::before {
+        top: 40%;
+        left: 50%;
+        content: "";
+        position: absolute;
+        width: 4px;
+        height: 7px;
+        border-right: 2px solid var(--secondary-color);
+        border-bottom: 2px solid var(--secondary-color);
+        -webkit-transform: translate(-50%, -50%) rotate(45deg) scale(0);
+        -ms-transform: translate(-50%, -50%) rotate(45deg) scale(0);
+        transform: translate(-50%, -50%) rotate(45deg) scale(0);
+        opacity: 0;
+        -webkit-transition: all 0.1s cubic-bezier(0.71, -0.46, 0.88, 0.6),opacity 0.1s;
+        -o-transition: all 0.1s cubic-bezier(0.71, -0.46, 0.88, 0.6),opacity 0.1s;
+        transition: all 0.1s cubic-bezier(0.71, -0.46, 0.88, 0.6),opacity 0.1s;
+      }
+
+      .ui-checkbox:hover {
+        border-color: var(--primary-color);
+      }
+
+      .ui-checkbox:checked {
+        background: var(--primary-color);
+        border-color: transparent;
+      }
+
+      .ui-checkbox:checked::before {
+        opacity: 1;
+        -webkit-transform: translate(-50%, -50%) rotate(45deg) scale(var(--checkmark-size));
+        -ms-transform: translate(-50%, -50%) rotate(45deg) scale(var(--checkmark-size));
+        transform: translate(-50%, -50%) rotate(45deg) scale(var(--checkmark-size));
+        -webkit-transition: all 0.2s cubic-bezier(0.12, 0.4, 0.29, 1.46) 0.1s;
+        -o-transition: all 0.2s cubic-bezier(0.12, 0.4, 0.29, 1.46) 0.1s;
+        transition: all 0.2s cubic-bezier(0.12, 0.4, 0.29, 1.46) 0.1s;
+      }
+
+      .ui-checkbox:active:not(:checked)::after {
+        -webkit-transition: none;
+        -o-transition: none;
+        -webkit-box-shadow: none;
+        box-shadow: none;
+        transition: none;
+        opacity: 1;
+      }
+
+      #map{
+        filter: grayscale(1);
+      }
+
+      .site-footer {
+        padding: 25px 0;
+      }
+
+      .footer-content {
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+      }
+
+      .footer-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-direction: row;
+        gap: 25px;
+      }
+
+      .logo-footer{
+        flex: 1;
+        gap: 14px;
+        flex-direction: row;
+        display: flex;
+        align-items: center;
+      }
+
+      .logoImg-footer img{
+        width: 55px;
+      }
+
+      .logoTitle-footer h2{
+        transition: 0.3s ease;
+        color: #fff;
+        font-size: clamp(18px, 4vw, 22px);
+        margin: 0;
+      }
+
+      .logoTitle-footer h2:hover{
+        opacity: 0.5;
+      }
+
+      .contact-info {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+      }
+
+      .contact-info a {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 14px;
+        transition: 0.3s ease;
+      }
+
+      .contact-info a h5{
+        word-break: break-all;
+        flex: 1;
+        font-weight: normal;
+        color: #fff;
+        font-size: clamp(16px, 4vw, 18px);
+      }
+
+      .contact-info a svg{
+        fill: #009500;
+        width: 22px;
+        height: 22px;
+      }
+
+      .contact-info a:hover {
+        opacity: 0.5;
+      }
+
+      .policy-links {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+      }
+
+      .policy-links a {
+        transition: 0.3s ease;
+        color: #fff;
+        font-size: clamp(16px, 4vw, 18px);
+      }
+
+      .policy-links a:hover {
+        opacity: 0.5;
+      }
+
+      .footer-content p {
+        border-top: 0.2px solid #ffffffb3;
+        padding: 0;
+        padding-top: 25px;
+        text-align: center;
+        color: #fff;
+        font-size: clamp(16px, 4vw, 18px);
+      }
+
+      .fl-col{
+        display: flex;
+        flex-direction: column-reverse;
+      }
+
+      @media (max-width: 991px) {
+        .navigation{
+          display: none;
+        }
+
+        .header{
+          justify-content: center;
+        }
+
+        .stats{
+          align-items: unset;
+          text-align: center;
+          flex-direction: column;
+          gap: 68px;
+        }
+
+        .our-service_box{
+          grid-template-columns: repeat(2, 1fr);
+        }
+
+        .fields-form{
+          width: 100%;
+        }
+
+        .tarif{
+          grid-template-columns: repeat(1, 1fr);
+        }
+      }
+
+      @media (max-width: 767px) {
+        .stats-box{
+          grid-template-columns: repeat(1, 1fr);
+        }
+
+        .aboutus-img{
+          display: none;
+        }
+
+        .our-service_box{
+          grid-template-columns: repeat(1, 1fr);
+        }
+
+        .article-block-image{
+          margin: 0;
+          margin-bottom: 35px;
+          width: 100%;
+        }
+
+        .footer-header{
+          align-items: unset;
+          flex-direction: column;
+        }
+      }
+    </style>
+
+    
+  </head>
+
+  <body>
+
+    
+
+    <div class="header-lay transaction__boxjk">
+      <div class="main-container">
+        <div class="header">
+          <a class="logo" href="./">
+            <div class="logoImg"><img src="logo2.png" alt="" /></div>
+            <div class="logoTitle"><h2>Herbalicioushoot</h2></div>
+          </a>
+          <div class="navigation">
+            <a href="./" class="nav-link">Home</a>
+            <a href="./#aboutus" class="nav-link">About us</a>
+            <a href="./#service" class="nav-link">Our Services</a>
+            <a href="./#comments" class="nav-link">Comments</a>
+            
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="main-container">
+      <div class="header-hero">
+        <h1>Eat consciously and healthily with us</h1>
+
+        <div class="banner__scroll-down">
+          <a href="./#statistics">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="16"
+              fill="currentColor"
+              class="banner__scroll-icon"
+              viewBox="0 0 16 16"
+            >
+              <path
+                fill-rule="evenodd"
+                d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708"
+              />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    
+
+<div class="privacy__block-lay">
+  <div class="main-container">
+    <div class="privacy__block">
+        <div class="content-privacy"><div id="privacyPolicyContainer" class="privacy-policy-container">
+  <div id="privacyPolicySection" class="privacy-policy-section-box">
+    <h2 class="policy-heading">Privacy Statement</h2>
+    <p class="policy-effective-date">Effective Date: 07-11-2026</p>
+    <p class="policy-intro-paragraph">
+      This Privacy Policy outlines the data handling practices for Herbalicioushoot. We are deeply committed to safeguarding your personal information and upholding your right to privacy. This document details the categories of data we gather, how we utilize and secure that information, and the rights you possess concerning the access, amendment, or removal of your personal data. Our operations strictly adhere to all relevant privacy legislation and regulations, including those applicable in the United States, such as the California Consumer Privacy Act (CCPA). We urge you to review this policy thoroughly to understand our approach to your personal information.
+    </p>
+
+    <h3 class="policy-section-container-heading">1. Data Collection and Usage</h3>
+    <p class="policy-text">
+      At Herbalicioushoot, we collect data that you willingly provide while engaging with our services, primarily through our landing page. The personal data we may collect includes, but is not limited to, the following:
+    </p>
+    <ul class="policy-list">
+      <li class="policy-list-item">Contact details such as your full name, email address, and telephone number.</li>
+      <li class="policy-list-item">Financial and transactional information required for purchasing our services.</li>
+      <li class="policy-list-item">User account credentials and authentication information.</li>
+      <li class="policy-list-item">Information about your website usage, such as pages viewed, duration of visits, and other analytical metrics.</li>
+    </ul>
+    <p class="policy-text">
+      We leverage this information to deliver and enhance our services, process your transactions, respond to your inquiries, and customize your user experience. Furthermore, we may use your data to send you communications about updates or special offers that align with your interests. All data usage is performed in strict accordance with applicable privacy laws.
+    </p>
+
+    <h3 class="policy-section-block-heading">2. Legal Grounds for Data Processing and Adherence</h3>
+    <p class="policy-text">
+      Our data processing activities are conducted in full compliance with pertinent data protection regulations within the United States. Specifically, we observe the provisions of the California Consumer Privacy Act (CCPA) when applicable. The legal bases upon which we collect and utilize the personal information described in this policy include:
+    </p>
+    <ul class="policy-list">
+      <li class="policy-list-item"><strong>Your Explicit Consent:</strong> Where you have provided clear consent for us to use your personal information for specific purposes.</li>
+      <li class="policy-list-item"><strong>Contractual Necessity:</strong> When processing is essential to fulfill the terms of a contract or to deliver services for which you have engaged with us.</li>
+      <li class="policy-list-item"><strong>Compliance with Legal Obligations:</strong> When we must process your data to meet mandatory legal requirements.</li>
+      <li class="policy-list-item"><strong>Legitimate Business Interests:</strong> In certain situations, our legitimate interests in providing a high-quality service may necessitate data processing, provided such processing does not override your fundamental rights and freedoms.</li>
+    </ul>
+    <p class="policy-text">
+      We regularly review our privacy policies to ensure they remain current with the latest legal standards and incorporate any regulatory revisions issued by governmental authorities in the United States.
+    </p>
+
+    <h3 class="policy-section-wrap-heading">3. Your Rights Regarding Personal Information: Access, Correction, and Deletion</h3>
+    <p class="policy-text">
+      We prioritize transparency and recognize the importance of your personal data. You possess the right to access, update, rectify, or request the erasure of your personal information that we hold. Should you wish to review the data we have stored about you or make any modifications, please follow the procedures detailed below:
+    </p>
+    <ul class="policy-list">
+      <li class="policy-list-item"><strong>Access to Your Data:</strong> You may submit a request at any time to obtain a comprehensive summary of the personal data we maintain about you, along with information on how it is being used.</li>
+      <li class="policy-list-item"><strong>Data Correction:</strong> If you identify any inaccuracies or outdated information within your personal data, you have the right to request corrections. We are committed to maintaining accurate records and will promptly update your data upon receiving a verified request.</li>
+      <li class="policy-list-item"><strong>Data Deletion:</strong> In accordance with applicable laws, you can request the complete removal of your personal data from our systems. Once a deletion request is verified and approved, your information will be permanently erased, except where retention is mandated by law or necessary for record-keeping purposes as specified in this policy.</li>
+      <li class="policy-list-item"><strong>Opt-Out from Communications:</strong> If you prefer not to receive future promotional communications, you may opt-out either by adjusting your account settings on our website or by following the unsubscribe instructions included in our messages.</li>
+    </ul>
+    <p class="policy-text">
+      To safeguard your privacy and ensure the security of your requests, we may ask you to verify your identity before processing any requests for access, correction, or deletion. We endeavor to fulfill all such requests within 30 days, aligning with the standards set by relevant United States privacy legislation.
+    </p>
+
+    <h3 class="policy-section-container-heading">4. Data Security Protocols</h3>
+    <p class="policy-text">
+      The security of your personal information is of utmost importance to us. Herbalicioushoot implements a variety of administrative, technical, and physical safeguards specifically designed to protect your data from unauthorized access, alteration, disclosure, or destruction. Our security practices include:
+    </p>
+    <ul class="policy-list">
+      <li class="policy-list-item">Application of encryption protocols for both data transmission and storage.</li>
+      <li class="policy-list-item">Regular security evaluations and continuous monitoring of our information systems.</li>
+      <li class="policy-list-item">Strict access controls, ensuring personal data is only accessible by authorized personnel.</li>
+      <li class="policy-list-item">Deployment of firewalls and advanced intrusion detection systems.</li>
+    </ul>
+    <p class="policy-text">
+      However, please be aware that no method of data transmission over the Internet or electronic storage can be guaranteed as 100% secure. While we take extensive measures to protect your information, we cannot assure its absolute security.
+    </p>
+
+    <h3 class="policy-section-container-heading">5. Data Retention and Archiving</h3>
+    <p class="policy-text">
+      We retain your personal information only for as long as necessary to provide our services, comply with our legal obligations, resolve potential disputes, and enforce our agreements. The specific duration for which we keep certain records may vary based on the nature of the information and its collection purpose. Generally, our retention periods are as follows:
+    </p>
+    <ul class="policy-list">
+      <li class="policy-list-item">Transactional records and account information are maintained for the period required to fulfill contractual duties and for a reasonable period thereafter.</li>
+      <li class="policy-list-item">Analytical data, collected through various technologies, is stored in an aggregated and anonymized format for ongoing analysis and service improvement.</li>
+      <li class="policy-list-item">Data mandated for retention under United States regulations is securely stored until the statutory retention period concludes.</li>
+    </ul>
+    <p class="policy-text">
+      Upon the expiration of the relevant retention period, personal data will be securely deleted or anonymized to ensure it can no longer identify you.
+    </p>
+
+    <h3 class="policy-section-wrap-heading">6. Information Sharing and Disclosure</h3>
+    <p class="policy-text">
+      Your personal information may be shared with trusted third-party service providers who support our business operations or help us fulfill your requests. These third parties are granted restricted access to your data, strictly for the purpose of performing specific tasks on our behalf, and are contractually bound to protect your information with the same diligence we apply.
+    </p>
+    <p class="policy-text">
+      We may also disclose data if legally compelled to do so, or if we genuinely believe that such disclosure is necessary to safeguard the rights, assets, or safety of our company, our users, or other parties. In such circumstances, only the absolute minimum personal information required will be disclosed.
+    </p>
+
+    <h3 class="policy-section-container-heading">7. Cross-Border Data Transfers</h3>
+    <p class="policy-text">
+      While we primarily process your personal data within our secure information systems located in the United States, there might be occasions where information is transferred to or maintained on systems situated in jurisdictions outside of the United States. In these situations, we ensure that robust safeguards, such as contractual protections and industry-standard security measures, are in place to protect your data in accordance with the requirements of applicable privacy laws.
+    </p>
+
+    <h3 class="policy-section-block-heading">8. Your Rights and Choices Regarding Your Data</h3>
+    <p class="policy-text">
+      We are steadfast in our commitment to honoring your privacy rights. Depending on your geographical location and the nature of your interaction with us, you may be entitled to the following rights concerning your personal data:
+    </p>
+    <ul class="policy-list">
+      <li class="policy-list-item"><strong>Right to Access:</strong> To request a comprehensive report of the personal information we hold about you.</li>
+      <li class="policy-list-item"><strong>Right to Rectification:</strong> To request updates or corrections to any inaccuracies found in your information.</li>
+      <li class="policy-list-item"><strong>Right to Erasure:</strong> To request the permanent deletion of your personal information from our records, subject to certain legal exceptions and retention obligations.</li>
+      <li class="policy-list-item"><strong>Right to Restrict Processing:</strong> To seek limitations on the processing of your personal data under specific conditions.</li>
+      <li class="policy-list-item"><strong>Right to Data Portability:</strong> To request that a copy of your information be provided in a structured, commonly used, and machine-readable format.</li>
+      <li class="policy-list-item"><strong>Right to Object/Opt-Out:</strong> To withdraw your consent for data processing, which includes opting out of receiving promotional communications from us.</li>
+    </ul>
+    <p class="policy-text">
+      To exercise these rights, please utilize the mechanisms provided on our website or contact our support team through the communication channels available within your user account area. Please note that we may require additional verification to confirm your identity before processing your request. Our aim is to respond to all verified requests within 30 days.
+    </p>
+
+    <h3 class="policy-section-wrap-heading">9. Policy Modifications and Revisions</h3>
+    <p class="policy-text">
+      We retain the prerogative to amend or update this Privacy Policy periodically to reflect changes in our operational practices or to comply with evolving legal requirements. Any significant alterations that materially impact your privacy rights will be communicated through our website or other appropriate channels. It is your responsibility to review this Privacy Policy regularly to remain informed of our practices. Unless otherwise specified, all changes will become effective immediately upon their publication.
+    </p>
+    <p class="policy-text">
+      Your continued engagement with our services subsequent to any modifications to this Privacy Policy will signify your acknowledgment of these changes and your agreement to abide by the updated terms.
+    </p>
+
+    <h3 class="policy-section-wrap-heading">10. Supplementary Disclosures</h3>
+    <p class="policy-text">
+      Within our digital operational framework, we may conduct surveys, contests, or promotional activities that necessitate the submission of personal data. In such scenarios, specific additional disclosures and terms will be provided, which will be incorporated by reference into this Privacy Policy. We encourage you to review these supplementary terms to fully understand how your personal data will be processed in these particular contexts.
+    </p>
+    <p class="policy-text">
+      We are also committed to protecting your privacy when you utilize third-party plug-ins and social media integrations. These external systems operate under their own distinct privacy policies and practices, which are independent of our own. We advise you to review those policies separately to understand their data handling procedures.
+    </p>
+
+    <h3 class="policy-section-wrap-heading">11. Concluding Remarks</h3>
+    <p class="policy-text">
+      At Herbalicioushoot, the protection of your personal information is a responsibility we treat with utmost seriousness. Our systems and policies are meticulously designed to safeguard your data while simultaneously delivering high-quality services. By utilizing our website and services, you indicate your agreement to the practices detailed within this Privacy Policy. We value your trust and are dedicated to maintaining transparency regarding our data handling procedures.
+    </p>
+    <p class="policy-text">
+      Should you have any inquiries concerning our Privacy Policy or the practices outlined herein, please consult the FAQ section on our website. Your ongoing engagement with our services implies your comprehension and acceptance of these policies as they evolve over time.
+    </p>
+    <p class="policy-text">
+      Thank you for choosing Herbalicioushoot. We are committed to ensuring that your online privacy experience remains secure, transparent, and aligned with the highest standards stipulated by United States law.
+    </p>
+  </div>
+</div></div> 
+    </div>
+  </div>
+</div>
+
+
+
+    <div class="site-footer filter--cardtu">
+      <div class="main-container">
+        <div class="footer-content">
+          <div class="footer-header">
+            <a class="logo-footer" href="./">
+              <div class="logoImg-footer"><img src="logo2.png" alt="" /></div>
+              <div class="logoTitle-footer"><h2>Herbalicioushoot</h2></div>
+            </a>
+            <div class="policy-links">
+              <a href="privacyPolicy.html">Privacy policy</a>
+              <a href="terms-of-service.html">Terms & Conditions</a>
+              <a href="disclaimer.html">Disclaimer</a>
+            </div>
+            
+          </div>
+          <p>&#169; 2026 Herbalicioushoot</p>
+        </div>
+      </div>
+    </div>
+
+    
+
+</body>
+</html>
